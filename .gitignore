@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Coverage
+htmlcov/
+
+
+# Test coverage
+.coverage
+
+# python-version
+.python-version
+
+# Ruff cache
+.ruff_cache/
+
+# Pytest cache
+.pytest_cache/
